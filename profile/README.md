@@ -5,7 +5,7 @@ At **The Lumera Works**, creativity has no single format.
 
 We are an independent creative studio dedicated to creating **digital art, visual experiences, interactive projects, games, worlds, and original concepts**. Rather than limiting ourselves to one medium, we explore whatever form best allows an idea to come to life.
 
-From carefully crafted 2D and 3D artwork to game projects, Minecraft experiences, visual concepts, digital experiments, and entirely new creative ventures, every project begins with the same principle:
+From carefully crafted 2D and 3D artwork to standalone games, Minecraft experiences, visual concepts, digital experiments, and entirely new creative ventures, every project begins with the same principle:
 
 **Create something that feels worth creating.**
 
@@ -23,17 +23,15 @@ Technology is a tool. Creativity is the foundation. And imagination is what conn
 
 For more than a decade, I have explored the world of digital creativity — beginning with simple designs and gradually expanding into 2D art, 3D art, visual design, worldbuilding, game development, Minecraft projects, and many other forms of digital creation.
 
-Over time, I realized something important:
+In 2021, a long-held childhood dream began taking shape: building an independent studio where all of these disciplines could come together under one roof. Over the years, that vision evolved — and with the development and release of **Balaxy**, our very first standalone game, that dream became reality.
+
+Along the way, I realized something important:
 
 **I never wanted to be defined by a single medium.**
 
 Design was where my journey began, but it was never where my curiosity ended.
 
 Every new project opened another door. A graphic could become a world. A 3D model could become part of a larger story. A Minecraft project could become an entire universe. A game could become a way of expressing an idea that could not exist as a static image.
-
-That constant desire to explore eventually became the foundation of The Lumera Works.
-
-The studio was created as a place where these ideas can exist together — without forcing creativity into a predefined box.
 
 I believe that the most interesting projects often begin with a simple question:
 
@@ -43,15 +41,13 @@ What if an image became a world?
 What if a game became a story?  
 What if a familiar idea was approached from an entirely different direction?
 
-Those questions are what keep me creating.
-
-The Lumera Works is my way of giving those ideas a place to exist.
+Those questions are what keep me creating — and **The Lumera Works** is the place where those ideas come to life.
 
 ---
 
 # Our Philosophy
 
-The philosophy of **The Lumera Works** is built around three fundamental principles:
+The philosophy of **The Lumera Works** is built around four fundamental principles:
 
 ### 1. **Creativity Over Convention**
 
@@ -81,9 +77,17 @@ Sometimes a project exists to tell a story.
 Sometimes it exists to experiment.  
 Sometimes it exists simply because creating it is exciting.
 
-What matters is that there is genuine intent behind the work.
+What matters is that there is genuine intent behind the work. We believe quality comes from caring about the details, respecting the creative process, and creating something that feels authentic to its creator.
 
-We believe quality comes from caring about the details, respecting the creative process, and creating something that feels authentic to its creator.
+---
+
+### 4. **The Project Determines the Pace**
+
+We do not create to satisfy an algorithm or a rigid release calendar.
+
+Every idea, game, and visual project gets the time it genuinely needs to grow, mature, and reach its full potential — including space for experimentation, reflection, and creative rest.
+
+**A project does not owe the calendar a release.**
 
 ---
 
@@ -91,7 +95,7 @@ We believe quality comes from caring about the details, respecting the creative 
 
 The Lumera Works is intentionally broad.
 
-Our work can span across multiple areas of digital creativity, including:
+Our work spans across multiple areas of digital creativity, including:
 
 - **2D Art & Graphic Design**
 - **3D Art & Modeling**
@@ -103,11 +107,7 @@ Our work can span across multiple areas of digital creativity, including:
 - **Interactive Experiences**
 - **Original Creative Projects**
 
-These categories are not boundaries.
-
-They are simply different tools through which ideas can take shape.
-
-A project may belong to one category, several of them, or none at all.
+These categories are not boundaries. They are simply different tools through which ideas can take shape. A project may belong to one category, several of them, or none at all.
 
 ---
 
@@ -120,9 +120,7 @@ A 3D model can become part of a game.
 A Minecraft world can become the foundation of a larger project.  
 A visual concept can evolve into an entire creative universe.
 
-This connection between disciplines is where some of the most interesting ideas emerge.
-
-Rather than treating every medium as a separate destination, we see them as parts of the same creative ecosystem.
+This connection between disciplines is where some of the most interesting ideas emerge. Rather than treating every medium as a separate destination, we see them as parts of the same creative ecosystem.
 
 **One idea can become many things.**
 
@@ -156,7 +154,7 @@ At The Lumera Works, we are committed to:
 - Maintaining a high standard of visual and technical quality.
 - Creating projects with genuine intention rather than following trends blindly.
 - Preserving the individuality and authenticity behind every creation.
-- Giving ambitious ideas the opportunity to become reality.
+- Giving ambitious ideas the time and space they need to become reality.
 - Building a creative environment where different disciplines can coexist and inspire one another.
 
 Most importantly, we remain committed to **creating because we genuinely love to create.**
