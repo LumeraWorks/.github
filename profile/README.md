@@ -183,4 +183,4 @@ Because creativity was never meant to stay inside a box.
 
 ---
 
-**© 2026 The Lumera Works — All rights reserved**
+**© 2021 - 2027 The Lumera Works — All rights reserved**
